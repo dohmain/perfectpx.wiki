@@ -18,6 +18,8 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
+| `title`       | string    | not null                       |
+| `description` | string    | not null                       |
 | `img_url`     | string    | not null                       |
 | `creator_id`  | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
