@@ -30,16 +30,22 @@
     pictures: {
       11: {
         id: 11,
+        title: "Bullet Time"
+        description: "I've never seen anyone move that fast"
         imgUrl: "https://...",
         creatorId: 2,
       },
       12: {
         id: 12,
+        title: "Red Apple"
+        description: "Better drag, more flavour, less throat burn"
         imgUrl: "https://...",
         creatorId: 1,
       },
       13: {
         id: 13,
+        title: "Accidental Selfie"
+        description: "oops..."
         imgUrl: "https://...",
         creatorId: 1,
       }
