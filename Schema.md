@@ -20,7 +20,7 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `img_url'     | string    | not null                       |
+| `img_url`     | string    | not null                       |
 | `creator_id`  | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
@@ -31,7 +31,7 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `user_id'     | integer   | not null, indexed, foreign key |
+| `user_id`     | integer   | not null, indexed, foreign key |
 | `followed_id` | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
