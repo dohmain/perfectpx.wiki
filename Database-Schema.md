@@ -1,4 +1,4 @@
-## `users`
+### `users`
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -14,7 +14,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## `pictures`
+### `pictures`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
@@ -25,7 +25,7 @@
 * `creator_id` references `users`
 * index on `creator_id`
 
-## `follows`
+### `follows`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
