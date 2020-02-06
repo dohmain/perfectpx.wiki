@@ -25,8 +25,8 @@
         fname: "Jules",
         lname: "Winnnfield",
         photos: [],
-      },
-    }
+      }
+    },
     pictures: {
       11: {
         id: 11,
@@ -42,8 +42,8 @@
         id: 13,
         imgUrl: "https://...",
         creatorId: 1,
-      },
-    }
+      }
+    },
     follows: {
       21: {
         followerId: 1,
@@ -54,7 +54,7 @@
         userId: 2,
       }
     }
-  }
+  },
   ui: {
     loading: true/false
   },
