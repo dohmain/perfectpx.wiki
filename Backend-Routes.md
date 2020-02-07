@@ -11,11 +11,11 @@
 * `DELETE /api/session` - log out
 
 #### `pictures`
-* `GET /api/px` - returns pictures
-* `GET /api/px/:id` - returns a picture
-* `POST /api/px` - post a picture
-* `PATCH /api/px/id` - edit a picture (title and description)
-* `DELETE /api/px/:id` - delete a picture
+* `GET /api/photo` - returns pictures
+* `GET /api/photo/:id` - returns a picture
+* `POST /api/photo` - post a picture
+* `PATCH /api/photo/id` - edit a picture (title and description)
+* `DELETE /api/photo/:id` - delete a picture
 
 #### `follows`
 * `GET /api/users/:user_id/follow` - follow a user
