@@ -9,6 +9,8 @@
         fname: "Joe",
         lname: "Doh",
         photos: [12, 13],
+        followed_user_ids: [2],
+        follower_ids: [2, 3],
       },
       2: {
         id: 2,
@@ -17,6 +19,8 @@
         fname: "Thomas",
         lname: "Anderson",
         photos: [11],
+        followed_user_ids: [1, 3],
+        follower_ids: [1, 3],
       },
       3: {
         id: 3,
@@ -25,6 +29,8 @@
         fname: "Jules",
         lname: "Winnnfield",
         photos: [],
+        followed_user_ids: [1, 2],
+        follower_ids: [2],
       }
     },
     pictures: {
@@ -50,16 +56,6 @@
         creatorId: 1,
       }
     },
-    follows: {
-      21: {
-        followerId: 1,
-        userId: 2,
-      },
-      22: {
-        followerId: 3,
-        userId: 2,
-      }
-    }
   },
   ui: {
     loading: true/false
