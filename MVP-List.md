@@ -6,17 +6,18 @@
 * Users can't use certain features without logging in
 
 ### 3. Post Pictures
-* Logged in users can post pictures
-* Users can view a gallery of pictures
+* Logged in users can post photos
+* Logged in users can edit photos
 
 ### 4. Follows
 * Logged in users can follow other users
-* Logged in users can view a list of users being followed
 
 ### 5. Home Feed
 * Logged in users are shown their 'Home Feed' gallery
+* Logged in users can comment on photos
 
 ### 6. Profile Page
-* Users have a public profile of their own pictures
+* Logged in users have a public profile of their own pictures
+* Logged in users can view their followers and followees
 
 ### 7. Production README
